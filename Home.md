@@ -14,9 +14,11 @@ This repository is an expansion of the Azure IoT Hub functionality of the [djaus
     1. Echo
     1. Uppercase
     1. Send back the requested environment value (Temperature, Pressure, ..) These value were fixed though
-    1. Send back simulated environment data ( with values randomly set on each call with a specified range, and including alters, as per the .. example.
+    1. Send back simulated environment data ( with values randomly set on each call with a specified range, and including alters, as per the Telemetry Quickstart below.
 * The [Azure IOT Hub Telemetry Quickstart](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-dotnet) functionality was also added to the GitHub Repository (but not to the Store app (yet)).
+* A change was made to the functionality in both the Telemetry example and the Device Streaming function point 4, such that the device gets live data from a web data source, for capital cities around the world on a rotational basis.
 
+_**Next:**_ Possible Extensions
 
 ![The roadmap](https://github.com/djaus2/Azure-IoT-Hub-Workbench/blob/master/media/roadmapfooter.png)
 
