@@ -16,3 +16,6 @@ This repository is an expansion of the Azure IoT Hub functionality of the [djaus
     1. Send back simulated environment data ( with values randomly set on each call with a specified range, and including alters, as per the .. example.
 * The [Azure IOT Hub Telemetry Quickstart](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-dotnet) functionality was also added to the GitHub Repository (but not to the Store app (yet)).
 
+
+![The roadmap](https://github.com/djaus2/Azure-IoT-Hub-Workbench/blob/master/media/roadmapfooter.png)
+
