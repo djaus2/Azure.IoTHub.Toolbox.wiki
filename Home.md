@@ -5,7 +5,7 @@ This repository is an expansion of the Azure IoT Hub functionality of the [djaus
 [Read more ...](https://github.com/djaus2/Azure-IoT-Hub-Workbench/wiki/Repository-Roadmap---The-story-so-far)
 
 ## Future Extensions
-
+As per above, it is intended that repository extends the list of Azure IoT Hub features implemented in the [djaus2/AzDeviceStreaming](https://github.com/djaus2/AzDeviceStreaming) repository. The following is a list of possible extensions that can be added 
 [Read more ...](https://github.com/djaus2/Azure-IoT-Hub-Workbench/wiki/Repository-Roadmap:-Future-Extensions)
 
 
