@@ -1,6 +1,3 @@
-# Roadmap for this Repository
-
-## The Story So Far
 This repository is an expansion of the Azure IoT Hub functionality of the [djaus2/AzDeviceStreaming](https://github.com/djaus2/AzDeviceStreaming) GitHub repository which was focused upon the DeviceStreaming functionality. The object of that repository was to mimic the [Azure Device Streaming Quickstart](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-device-streams-echo-csharp) from Microsoft Docs in that:
 * The Device Streaming client and server functionality of the Quickstart .Net Core sample apps was refactored into a reusable .Net Standard class library.
 * It provided a UWP app that could act as either/or both ends of Device Streaming, the user end and the (IoT) device.
