@@ -8,7 +8,7 @@ _Comment:_ An aim of this toolbox is to provide the UWP as the client side app t
     * Get Device Streaming running on an Azure Sphere
 * An Xamarin app to implement many of the client side (user) features of the UWP app.
 * [STARTED] A suite of IoT apps running on devices such as the RPI (running IoT-Core AND running Raspbian etc) to interact with sensors and actuators on the device.
-* Infrastructure to orchestrate the deployment of these apps directly or through IoT Hub management tools, from the client side(user) app.
+* [DONE] Infrastructure to orchestrate the deployment of these apps directly, from the client side(user) app. Now in-app.
 * Azure IoT Hub Edge support
 * More coming.. Suggestions? Place an Issue.
 
