@@ -10,7 +10,7 @@ _Comment:_ An aim of this toolbox is to provide the UWP as the client side app t
 * [STARTED] A suite of IoT apps running on devices such as the RPI (running IoT-Core AND running Raspbian etc) to interact with sensors and actuators on the device.
     * Done as .NET Core app that has been built for various OS and CPUs. 
     * Stored on blog and copied to app when required.
-    * .NET Core apps are deployed as copy folder target as Standalone apps.
+    * .NET Core apps are deployed as copy folder to target as Standalone apps.
 * [DONE] Infrastructure to orchestrate the deployment of these apps directly, from the client side(user) app. 
     * Now in-app.
 * Azure IoT Hub Edge support
