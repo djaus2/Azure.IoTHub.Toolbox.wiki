@@ -8,7 +8,8 @@ _Comment:_ An aim of this toolbox is to provide the UWP as the client side app t
     * Get Device Streaming running on an Azure Sphere
 * An Xamarin app to implement many of the client side (user) features of the UWP app.
 * [STARTED] A suite of IoT apps running on devices such as the RPI (running IoT-Core AND running Raspbian etc) to interact with sensors and actuators on the device.
-    * Done as .NET Core app that has been built for various OS and CPUs. Store on blog and copied to app when required.
+    * Done as .NET Core app that has been built for various OS and CPUs. 
+    * Stored on blog and copied to app when required.
     * .NET Core apps are deployed as copy folder target as Standalone apps.
 * [DONE] Infrastructure to orchestrate the deployment of these apps directly, from the client side(user) app. 
     * Now in-app.
