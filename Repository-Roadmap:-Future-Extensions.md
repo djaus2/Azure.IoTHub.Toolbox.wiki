@@ -2,6 +2,7 @@ As per the previous post, it is intended that repository extends the list of Azu
 * [DONE] Remove client side (user) Console apps as well as the Background IoT-Core Service app.
 _Comment:_ An aim of this toolbox is to provide the UWP as the client side app to trigger IoT Hub functionality and to display results. The related aim is to provide a suite of apps that can be directly deployed to IoT devices, including deployment orchestrated by the UWP app.
 * [DONE] Implement the ["Control a device connected to an IoT hub" Quickstart](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-control-device-dotnet) functionality.
+* [DONE] Publish app to MS Store [Link](https://www.microsoft.com/en-au/p/azureiothubtoolbox/9pmcf9clttwz?activetab=pivot:overviewtab)
 * Demonstrate the [IOT Hub SSHH/RDP Device Proxy Quickstart](https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-device-streams-proxy-csharp) functionality
 * Extend the AzDeviceStream class library to other langauages, especially C for ther Azure Sphere
     * Get Device Streaming running on an Azure Sphere
